@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rookie Fox Studio — Contato</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container" role="article" aria-label="Contato Rookie Fox Studio">
+    <header>
+      <div class="logo"></div>
+      <div class="brand">
+        <h1>Rookie Fox Studio</h1>
+        <p>Entre em contato conosco</p>
+      </div>
+    </header>
+
+    <section>
+      <p>Gostaríamos de ouvir você! Preencha o formulário abaixo para enviar seu feedback, dúvidas ou sugestões.</p>
+      <form onsubmit="event.preventDefault(); alert('Obrigado pelo contato! Responderemos em breve.');">
+        <div>
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+        </div>
+
+        <div>
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="Seu e-mail" required>
+        </div>
+
+        <div>
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem aqui..." required></textarea>
+        </div>
+
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>Rookie Fox Studio · Curitiba — Brasil</p>
+      <p><span class="pill">Discord</span><span class="pill">YouTube</span><span class="pill">Twitch</span></p>
+    </footer>
+  </div>
+</body>
+</html>

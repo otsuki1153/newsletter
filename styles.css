@@ -1,0 +1,28 @@
+:root{
+    --bg:#0f1724;
+    --card:#0b1220;
+    --accent:#ff6b6b;
+    --accent-2:#7c5cff;
+    --muted:#9aa4b2;
+    --glass: rgba(255,255,255,0.04);
+    --radius:14px;
+    color-scheme: dark;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial; background:linear-gradient(180deg,var(--bg),#06111a); color:#e6eef8}
+.container{max-width:700px;margin:32px auto;padding:28px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:18px;box-shadow:0 10px 30px rgba(2,6,23,0.6);}
+
+header{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+/*.logo{width:68px;height:68px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;font-weight:800;color:#08101a;font-family:'Space Grotesk',sans-serif;box-shadow:0 6px 18px rgba(124,92,255,0.15)}*/
+.logo{width:68px;height:68px;border-radius:12px;background-image: url(rf_studio.png); background-size: cover; background-position: center; background-repeat: no-repeat;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(124,92,255,0.15)}
+.brand h1{margin:0;font-size:22px;letter-spacing:0.2px}
+.brand p{margin:2px 0 0;font-size:14px;color:var(--muted)}
+
+form{display:flex;flex-direction:column;gap:16px;margin-top:20px}
+label{font-weight:600;font-size:14px}
+input,textarea{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:12px 14px;border-radius:10px;color:inherit;outline:none;width:100%}
+textarea{min-height:120px;resize:vertical}
+.btn{background:linear-gradient(90deg,var(--accent),var(--accent-2));padding:12px 16px;border-radius:10px;border:none;color:#07101a;font-weight:700;cursor:pointer;align-self:flex-start}
+
+footer{margin-top:24px;text-align:center;color:var(--muted);font-size:13px}
+.pill{padding:6px 10px;background:rgba(255,255,255,0.02);border-radius:10px;border:1px solid rgba(255,255,255,0.03);display:inline-block;margin:0 4px}
